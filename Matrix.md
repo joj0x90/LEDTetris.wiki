@@ -53,9 +53,10 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row
 
 ## toString(matrix):
 _Arguments:_ two-dimensional array, that should be printed on the console.  
-Calling this method from the Matrix-object will print the adress-Matrix on the console.  
+Calling this method from the Matrix-object will return the given Matrix as a String.  
 Default is the pixel-Matrix.
-If it prints the pixel Matrix it will only print the colors each pixel has at his attribute
+If it returns the pixel Matrix it will only write the escaping strings for the colors each pixel has at his attribute, so that the returned String printed on the console will be colored.  
+_returns_ A string, which is formatted, to display the matrix properly.  
 
 ***
 
