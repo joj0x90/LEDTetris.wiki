@@ -54,6 +54,7 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row
 ## printMatrix(matrix):
 Calling this method from the Matrix-object will print the adress-Matrix on the console.  
 Default is the pixel-Matrix.
+If it prints the pixel Matrix it will only print the colors each pixel has at his attribute
 
 ***
 
