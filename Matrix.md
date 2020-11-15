@@ -1,6 +1,6 @@
 # Matrix.py
 
-## Descrption:
+## Description:
 This class will create a Matrix to controll the LEDs using two-dimensional cartesian coordiantes (x, y).  
 It will create two matrices, one with the adresses of the LEDs corresponding to their x and y coordinates, and one for the pixels of the matrix, so the user can see everything thats displayed on the LED matrix in the console.  
 Furthermore it will implement some functions to manipulate these matrices, such as inverting them and printog them to console.  
@@ -52,6 +52,7 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row
 ***
 
 ## printMatrix(matrix):
+_Arguments:_ two-dimensional array, that should be printed on the console.  
 Calling this method from the Matrix-object will print the adress-Matrix on the console.  
 Default is the pixel-Matrix.
 If it prints the pixel Matrix it will only print the colors each pixel has at his attribute
@@ -59,6 +60,7 @@ If it prints the pixel Matrix it will only print the colors each pixel has at hi
 ***
 
 ## invert_horizontally(y):
+_Arguments:_ y-> y-value of the row that should be inverted.   
 Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.
 
 ***
@@ -69,7 +71,21 @@ To invert the whole Matrix vertical, call invert_vertical from the Matrix-object
 ***
 
 ## getAdr(x, y):
+_Arguments:_ x -> x-value, y -> y-value  
 This Method returns the adress of the LED at the corresponding coordinates according to the adresses-Array.  
 The Arguments have to meet the following specs:  
 0 <= x < Xmax  
-0 <= y < Ymax
+0 <= y < Ymax  
+_returns_ adress of the corresponding LED  
+
+***
+
+## rgbcolor(color):  
+_Arguments:_ color -> three value tuple of r, g and b values.  
+will only work if each of the three values is between 0 and 255 (including 0 and 255).  
+_returns_ a string consisting of two spaces which, when printed on the console will output this two spaces in the given color  
+
+***
+
+## getPixels():
+_returns_ the pixel-matrix for the use in other classes.  
