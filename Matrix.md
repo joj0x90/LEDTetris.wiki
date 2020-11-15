@@ -26,8 +26,40 @@ datalines are arranged beginning each row at the same x-index:
         10 -> 11 -> 12 ->  13 -> 14  
 
 mode is set to 0 by default  
-example 01:  
-    from lib import Matrix  
-    X = 8  
-    Y = 15  
-    mat = Matrix(X, Y)  
+
+#### example 00:  
+&nbsp; `from lib import Matrix`  
+&nbsp; `X=8`  
+&nbsp; `Y=15`  
+&nbsp; `mat = Matrix(X, Y)`  
+creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a snake-like Arrangement of the datalines.  
+
+#### example 02:
+&nbsp; `from lib import Matrix`  
+&nbsp; `X=8`  
+&nbsp; `Y=15`  
+&nbsp; `mat = Matrix(X, Y, 1)`  
+creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row-like Arrangement of the datalines.  
+
+***
+
+## printAdressMatrix():
+Calling this method from the Matrix-object will print the adress-Matrix on the console
+
+***
+
+## invert_horizontally(y):
+Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.
+
+***
+
+## invert_vertical():
+To invert the whole Matrix vertical, call invert_vertical from the Matrix-object.
+
+***
+
+## getAdr(x, y):
+This Method returns the adress of the LED at the corresponding coordinates according to the adresses-Array.  
+The Arguments have to meet the following specs:  
+0 <= x < Xmax
+0 <= y < Ymax
