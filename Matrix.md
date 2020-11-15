@@ -1,5 +1,13 @@
 # Matrix.py
 
+## Descrption:
+This class will create a Matrix to controll the LEDs using two-dimensional cartesian coordiantes (x, y).  
+It will create two matrices, one with the adresses of the LEDs corresponding to their x and y coordinates, and one for the pixels of the matrix, so the user can see everything thats displayed on the LED matrix in the console.  
+Furthermore it will implement some functions to manipulate these matrices, such as inverting them and printog them to console.  
+You can also get the adress of a LED at given coordinates.  
+
+***
+
 ## Constructor:
 The constructor will create an array of adresses, it takes 3 arguments:  
 X -> number of columns of the Matrix  
@@ -43,8 +51,9 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row
 
 ***
 
-## printAdressMatrix():
-Calling this method from the Matrix-object will print the adress-Matrix on the console
+## printMatrix(matrix):
+Calling this method from the Matrix-object will print the adress-Matrix on the console.  
+Default is the pixel-Matrix.
 
 ***
 
@@ -61,5 +70,5 @@ To invert the whole Matrix vertical, call invert_vertical from the Matrix-object
 ## getAdr(x, y):
 This Method returns the adress of the LED at the corresponding coordinates according to the adresses-Array.  
 The Arguments have to meet the following specs:  
-0 <= x < Xmax
+0 <= x < Xmax  
 0 <= y < Ymax
