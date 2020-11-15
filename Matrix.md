@@ -51,7 +51,7 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row
 
 ***
 
-## printMatrix(matrix):
+## toString(matrix):
 _Arguments:_ two-dimensional array, that should be printed on the console.  
 Calling this method from the Matrix-object will print the adress-Matrix on the console.  
 Default is the pixel-Matrix.
