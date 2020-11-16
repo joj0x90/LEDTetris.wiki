@@ -9,6 +9,7 @@ At first I want to implement the following classes:
 * Blocks.py -> creates the standard Tetris-Blocks and returns them as an object. 
 * controller.py -> interacts with the controller  
 * Board.py -> creates the game board and manipulates the Matrix-object
+* colors.py -> provides methods to ouut colored text to the terminal
 
 The project structure is intended to be used the following way:
 first create a game board by calling the Board-constructor, the board then creates a new matrix as fundament for the game board and manipulates the matrix according to the game logic, so the programmer of the game logic should only use the Board class.
