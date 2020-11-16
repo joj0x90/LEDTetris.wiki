@@ -8,7 +8,7 @@ You can also get the adress of a LED at given coordinates.
 
 ## Constructor - Matrix(X, Y, mode):
 The constructor will create an array of adresses.  
-_Arguments:_ X -> number of columns of the matrix, Y -> number of rows of the matrix, mode -> describes how the datalines of the LED Strips are arranged.  
+_Arguments:_ **X** -> number of columns of the matrix, **Y** -> number of rows of the matrix, **mode** -> describes how the datalines of the LED Strips are arranged.  
 mode = 0:
 datalines are arranged like a snake:  
         0 &nbsp; ->  1 &nbsp; ->  2 &nbsp; ->  3 &nbsp; ->  4  
@@ -50,7 +50,7 @@ _raises Exception_ ValueError: when X or Y value is smaler than 0 or mode is not
 ***
 
 ## toString(matrix):
-_Arguments:_ two-dimensional array, that should be printed on the console.  
+_Arguments:_ **matrix** -> two-dimensional array, that should be printed on the console.  
 Calling this method from the Matrix-object will return the given Matrix as a String.  
 Default is the pixel-Matrix.
 If it returns the pixel Matrix it will only write the escaping strings for the colors each pixel has at his attribute, so that the returned String printed on the console will be colored.  
@@ -59,7 +59,7 @@ _returns_ A string, which is formatted, to display the matrix properly.
 ***
 
 ## invert_horizontally(y):
-_Arguments:_ y-> y-value of the row that should be inverted.   
+_Arguments:_ **y** -> y-value of the row that should be inverted.   
 Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.  
 _raises Exception:_ ValueError: when y is smaller than 0 or bigger than maximum Y of the matrix. 
 
@@ -71,7 +71,7 @@ To invert the whole Matrix vertical, call invert_vertical from the Matrix-object
 ***
 
 ## getAdr(x, y):
-_Arguments:_ x -> x-value, y -> y-value  
+_Arguments:_ **x** -> x-value, **y** -> y-value  
 This Method returns the adress of the LED at the corresponding coordinates according to the adresses-Array.  
 The Arguments have to meet the following specs:  
 0 <= x < Xmax  
