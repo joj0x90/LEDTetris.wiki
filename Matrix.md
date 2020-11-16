@@ -83,3 +83,10 @@ _returns_ adress of the corresponding LED.
 
 ## getPixels():
 _returns_ the pixel-matrix for the use in other classes.  
+
+***
+
+## setPixel(x, y, color):
+_Arguments:_ **x** -> x-value, **y** -> y-value, **color** -> rgb value.  
+This Method sets the pixel at (x, y) to the given color in the pixel-array.  
+_raises Exception_ ValueError: when x or y are out of range (between 0 and Xmax or Ymax) or when one of the three color channels is out of range (between 0 and 256).  
