@@ -1,6 +1,4 @@
-# Matrix.py
-
-## Description:
+# Description:
 This class will create a Matrix to controll the LEDs using two-dimensional cartesian coordiantes (x, y).  
 It will create two matrices, one with the adresses of the LEDs corresponding to their x and y coordinates, and one for the pixels of the matrix, so the user can see everything thats displayed on the LED matrix in the console.  
 Furthermore it will implement some functions to manipulate these matrices, such as inverting them and printog them to console.  
@@ -8,11 +6,9 @@ You can also get the adress of a LED at given coordinates.
 
 ***
 
-## Constructor:
-The constructor will create an array of adresses, it takes 3 arguments:  
-X -> number of columns of the Matrix  
-Y -> number of rows of the Matrix  
-mode -> describes how the dataline of the LEDs is arranged:  
+## Constructor - Matrix(X, Y, mode):
+The constructor will create an array of adresses.  
+_Arguments:_ X -> number of columns of the matrix, Y -> number of rows of the matrix, mode -> describes how the datalines of the LED Strips are arranged.  
 mode = 0:
 datalines are arranged like a snake:  
         0 &nbsp; ->  1 &nbsp; ->  2 &nbsp; ->  3 &nbsp; ->  4  
@@ -49,6 +45,8 @@ creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a sna
 &nbsp; `mat = Matrix(X, Y, 1)`  
 creates a Matrix-Object _mat_ with a 8x15 mutidimensional adress-array and a row-like Arrangement of the datalines.  
 
+_raises Exception_ ValueError: when X or Y value is smaler than 0 or mode is not 0 or 1.  
+
 ***
 
 ## toString(matrix):
@@ -62,7 +60,8 @@ _returns_ A string, which is formatted, to display the matrix properly.
 
 ## invert_horizontally(y):
 _Arguments:_ y-> y-value of the row that should be inverted.   
-Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.
+Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.  
+_raises Exception:_ ValueError: when y is smaller than 0 or bigger than maximum Y of the matrix. 
 
 ***
 
@@ -77,14 +76,8 @@ This Method returns the adress of the LED at the corresponding coordinates accor
 The Arguments have to meet the following specs:  
 0 <= x < Xmax  
 0 <= y < Ymax  
-_returns_ adress of the corresponding LED  
-
-***
-
-## rgbcolor(color):  
-_Arguments:_ color -> three value tuple of r, g and b values.  
-will only work if each of the three values is between 0 and 255 (including 0 and 255).  
-_returns_ a string consisting of two spaces which, when printed on the console will output this two spaces in the given color  
+_raises Exception:_ ValueError: when x or y are smaller tha 0 or bigger than maximum value in their specific direction in the matrix.   
+_returns_ adress of the corresponding LED.  
 
 ***
 
