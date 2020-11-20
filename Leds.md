@@ -8,11 +8,29 @@ The constructor will instantiate the object variable which represents the LED st
 
 ***
 
+### setAll(color):  
+_Arguments:_ **color** -> three-value tuple, represents r, g and b-channel of the color.
+This method will set all pixel of the Matrix to the given color.  
+_raises Exception:_ ValueError: when r, g or b-channel is out of its range (between 0 and 255)  
+
+***
+
+### setPixel(x, y, color):  
+_Arguments:_ **x** -> x-position of pixel, **y** -> y-Position of pixel, **color** -> three-value-tuple, represents r, g and b-channel of the color.  
+This method will set the pixel at (x, y) to the given color.  
+_raises Exception:_ ValueError: when r, g or b-channel is out of its range (between 0 and 255).#   
+
+***
+
 ### all_off():
 This Method will turn all LEDs off.  
 
 ***
 
-### wait(duration):
-_Arguments_ **duration** -> time in seconds the script should wait (pauses entire thread, so program wont work in the meantime, but LEDs will stay lit).  
-This method will force the thread to wait duration seconds (script can still be killed by typing Ctrl+C).  
+### update():  
+This method will "parse" the pixels-Array and display each LED in the corresponding color from the pixels-Array.  
+
+***
+
+### show():
+This method will update the LEDs, if not called the LEDS will not change.  
