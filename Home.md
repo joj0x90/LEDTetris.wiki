@@ -7,7 +7,7 @@ The LEDs will be controlled using Adafruits Neopixel library, the installation i
 At first I want to implement the following classes:
 * Matrix.py -> creates a Matrix of the LED-adresses and gives the programmer the possibility to manipulate the matrix, so it will fit the actual order of the data line of the LEDs.
 * Blocks.py -> creates the standard Tetris-Blocks and returns them as an object. 
-* controller.py -> interacts with the controller  
+* Controller.py -> interacts with the controller  
 * GameBoard.py -> creates the game board and manipulates the Matrix-object
 * Colors.py -> provides methods to ouut colored text to the terminal
 * Leds.py -> controls the LEDs of the matrix  
