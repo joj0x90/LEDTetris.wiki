@@ -58,6 +58,11 @@ _returns_ A string, which is formatted, to display the matrix properly.
 
 ***
 
+## initArray():  
+This method will initialize both the pixels- and the adresses-Arrays, it will be automatically called by the constructor.  
+
+***
+
 ## invert_horizontally(y):
 _Arguments:_ **y** -> y-value of the row that should be inverted.   
 Calling this method from the Matrix-object with the argument 0 <= y < Ymax will invert the corresponding row of the adresses-Matrix, it can be used to change the rows of the Matrix, so that they will correspond to your real datalines.  
