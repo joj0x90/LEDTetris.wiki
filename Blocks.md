@@ -2,7 +2,7 @@
 This Object contains some methods to wrap the differnet kind of Tetris blocks onto a two-dimensional array, given a start coordinate.
 The colors for each block are hardcoded.
 The blocks will rotate clockwise around a fixed point as described in following image:  
-![](https://vignette.wikia.nocookie.net/tetrisconcept/images/3/3d/SRS-pieces.png/revision/latest/window-crop/width/200/x-offset/0/y-offset/0/window-width/336/window-height/336?cb=20060626173148)
+![](https://i.stack.imgur.com/JLRFu.png)
 
 ***
 
