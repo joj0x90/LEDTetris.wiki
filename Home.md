@@ -4,6 +4,8 @@ This project is about controlling a LED Matrix (made out of adressable WS2812b L
 The whole development is done on a Raspberry Pi 3 B2 and written in python.  
 The LEDs will be controlled using Adafruits Neopixel library, the installation instruction of this library can be found [here](https://thepihut.com/blogs/raspberry-pi-tutorials/using-neopixels-with-the-raspberry-pi):
 
+All scripts are programmed using python3 and must run as root!
+
 At first I want to implement the following classes:
 * Matrix.py -> creates a Matrix of the LED-adresses and gives the programmer the possibility to manipulate the matrix, so it will fit the actual order of the data line of the LEDs.
 * Blocks.py -> creates the standard Tetris-Blocks and returns them as an object. 
