@@ -24,7 +24,7 @@ first create a game board by calling the Board-constructor, the board then creat
 `import board`  
 
 `PIN = board.D18  # GPIO18`  
-`VERBOSE = TRUE`
+`VERBOSE = True`
 `X = 8`  
 `Y = 15`  
 `gBoard = GameBoard.gameboard(X, Y)`  
